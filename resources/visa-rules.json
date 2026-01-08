@@ -1,0 +1,127 @@
+[
+  {
+    "destination": "GERMANY",
+    "passport": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 90,
+    "visaRequired": true,
+    "visaType": "TOURIST",
+    "documents": ["PASSPORT", "PHOTOS", "BANK_STATEMENT"],
+    "processingDays": 15
+  },
+  {
+    "destination": "USA",
+    "passport": "INDIA",
+    "purpose": "STUDY",
+    "maxStayDays": 365,
+    "visaRequired": true,
+    "visaType": "STUDENT",
+    "documents": ["PASSPORT", "PHOTOS", "OFFER_LETTER"],
+    "processingDays": 30
+  },
+  {
+    "destination": "INDIA",
+    "passport": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 365,
+    "visaRequired": false,
+    "visaType": "NONE",
+    "documents": [],
+    "processingDays": 0
+  },
+  
+  {
+    "destination": "GERMANY",
+    "passport": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 90,
+    "visaRequired": true,
+    "visaType": "TOURIST",
+    "documents": ["PASSPORT", "PHOTOS", "BANK_STATEMENT"],
+    "processingDays": 15
+  },
+  {
+    "destination": "GERMANY",
+    "passport": "INDIA",
+    "purpose": "BUSINESS",
+    "maxStayDays": 60,
+    "visaRequired": true,
+    "visaType": "BUSINESS",
+    "documents": ["PASSPORT", "PHOTOS", "INVITATION_LETTER"],
+    "processingDays": 20
+  },
+  {
+    "destination": "USA",
+    "passport": "INDIA",
+    "purpose": "STUDY",
+    "maxStayDays": 365,
+    "visaRequired": true,
+    "visaType": "STUDENT",
+    "documents": ["PASSPORT", "PHOTOS", "OFFER_LETTER"],
+    "processingDays": 30
+  },
+  {
+    "destination": "USA",
+    "passport": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 180,
+    "visaRequired": true,
+    "visaType": "TOURIST",
+    "documents": ["PASSPORT", "PHOTOS", "BANK_STATEMENT"],
+    "processingDays": 25
+  },
+  {
+    "destination": "UK",
+    "passport": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 180,
+    "visaRequired": true,
+    "visaType": "TOURIST",
+    "documents": ["PASSPORT", "PHOTOS", "BANK_STATEMENT"],
+    "processingDays": 20
+  },
+  {
+    "destination": "UK",
+    "passport": "INDIA",
+    "purpose": "BUSINESS",
+    "maxStayDays": 90,
+    "visaRequired": true,
+    "visaType": "BUSINESS",
+    "documents": ["PASSPORT", "PHOTOS", "INVITATION_LETTER"],
+    "processingDays": 18
+  },
+  {
+    "destination": "INDIA",
+    "passport": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 36500,
+    "visaRequired": false,
+    "visaType": "NONE",
+    "documents": [],
+    "processingDays": 0
+  },
+  {
+    "destination": "INDIA",
+    "passport": "INDIA",
+    "purpose": "BUSINESS",
+    "maxStayDays": 365,
+    "visaRequired": false,
+    "visaType": "NONE",
+    "documents": [],
+    "processingDays": 0
+  },
+  
+{
+  "destination": "GERMANY",
+  "passport": "INDIA",
+  "purpose": "TOURISM",
+  "maxStayDays": 120,
+  "visaRequired": true,
+  "visaType": "TOURIST",
+  "documents": ["PASSPORT", "PHOTOS", "BANK_STATEMENT"],
+  "processingDays": 20
+}
+
+]
+
+
