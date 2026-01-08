@@ -1,8 +1,7 @@
 # Compiled files
 *.class
 
-# Library files
-lib/*.jar
+
 
 # OS files
 .DS_Store
